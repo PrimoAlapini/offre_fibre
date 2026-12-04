@@ -1,3 +1,4 @@
+import CookieConsent from '../components/cookies/CookieConsent'
 import FunnelStep from '../components/form/FunnelStep'
 import Hero from '../components/hero/Hero'
 import Footer from '../components/layout/Footer'
@@ -22,6 +23,7 @@ const MetaPage = () => {
           <FunnelStep step={current} data={data} goTo={goTo} back={back} />
         )}
         <Footer />
+        <CookieConsent />
       </div>
     </FunnelContext.Provider>
   )
