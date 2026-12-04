@@ -10,7 +10,7 @@ const HeroVisual = () => (
       className="absolute inset-0 h-full w-full object-cover"
       loading="eager"
     />
-    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/40 to-black/20" />
+    <div className="absolute inset-0 bg-black/60" />
     <div className="relative flex h-full flex-col gap-4 p-6 md:p-8 lg:gap-8">
       <div>
         <h1 className="text-center text-3xl font-bold text-white md:text-left lg:text-4xl 2xl:text-[40px]">
