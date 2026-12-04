@@ -1,14 +1,16 @@
+import { asset } from '../utils/asset'
+
 export type Operator = { id: string; label: string; logo: string }
 
 const OPERATORS: Operator[] = [
-  { id: 'orange', label: 'Orange', logo: '/orange.png' },
-  { id: 'sosh', label: 'Sosh', logo: '/sosh.png' },
-  { id: 'bouygues', label: 'Bouygues Telecom', logo: '/bouygues.png' },
-  { id: 'sfr', label: 'SFR', logo: '/sfr.png' },
-  { id: 'free', label: 'Free', logo: '/Free_logo.png' },
+  { id: 'orange', label: 'Orange', logo: asset('/orange.png') },
+  { id: 'sosh', label: 'Sosh', logo: asset('/sosh.png') },
+  { id: 'bouygues', label: 'Bouygues Telecom', logo: asset('/bouygues.png') },
+  { id: 'sfr', label: 'SFR', logo: asset('/sfr.png') },
+  { id: 'free', label: 'Free', logo: asset('/Free_logo.png') },
 ]
 
-const CHEAPEST: Operator = { id: 'Le moins cher', label: 'Le moins cher', logo: '/le_moins_cher.webp' }
+const CHEAPEST: Operator = { id: 'Le moins cher', label: 'Le moins cher', logo: asset('/le_moins_cher.webp') }
 
 const EXCLUDED: Record<string, string[]> = {
   orange: ['orange', 'sosh'],
@@ -45,6 +47,6 @@ export const nextSteps = [
 export const recommendation = {
   title: 'Réduisez votre facture d’énergie en 2 minutes',
   text: "Économisez jusqu'à 326 €/an sur votre facture d'énergie. Votre offre est gratuite. La décision, c'est vous.",
-  image: '/energie.jpeg',
+  image: asset('/energie.jpeg'),
   link: 'https://bonplans-energie.fr/',
 }

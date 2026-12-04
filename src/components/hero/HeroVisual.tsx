@@ -1,10 +1,11 @@
 import { heroBadges } from '../../data/partners'
 import DealsCard from './DealsCard'
+import { asset } from '../../utils/asset'
 
 const HeroVisual = () => (
   <div className="relative min-h-[320px] overflow-hidden sm:min-h-[360px] md:min-h-0 md:rounded-2xl">
     <img
-      src="/two_girls_react.png"
+      src={asset('/two_girls_react.png')}
       alt="Famille profitant de sa box internet"
       className="absolute inset-0 h-full w-full object-cover"
       loading="eager"

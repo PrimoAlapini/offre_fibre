@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { openingHours } from '../../utils/serviceHours'
 import { CheckIcon } from '../ui/Icons'
 import AdvisorStatus from './AdvisorStatus'
+import { asset } from '../../utils/asset'
 
 const Point = ({ children }: { children: ReactNode }) => (
   <li className="flex items-start gap-3 text-gray-800">
@@ -43,7 +44,7 @@ const Advisor = () => (
       </div>
       <div className="w-full">
         <img
-          src="/men-call.jpeg"
+          src={asset('/men-call.jpeg')}
           alt="Téléconseiller"
           width="550"
           height="400"

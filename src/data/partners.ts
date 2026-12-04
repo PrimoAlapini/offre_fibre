@@ -1,9 +1,11 @@
+import { asset } from '../utils/asset'
+
 export type Partner = { name: string; logo: string }
 
 export const partners: Partner[] = [
-  { name: 'Free', logo: '/Free_logo.png' },
-  { name: 'Bouygues Telecom', logo: '/bouygues.png' },
-  { name: 'SFR', logo: '/sfr.png' },
+  { name: 'Free', logo: asset('/Free_logo.png') },
+  { name: 'Bouygues Telecom', logo: asset('/bouygues.png') },
+  { name: 'SFR', logo: asset('/sfr.png') },
 ]
 
 export const perks = ['✓ Gratuit', '✓ 2 minutes', '✓ Conseiller dédié']

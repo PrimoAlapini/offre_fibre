@@ -1,10 +1,12 @@
+import { asset } from '../../utils/asset'
+
 type Props = { progress?: number }
 
 const Header = ({ progress }: Props) => (
   <header className="bg-white">
     <div className="flex items-center justify-between px-5 py-3 md:px-8">
       <div className="flex items-center gap-2.5">
-        <img src="/fibre.svg" alt="Fibre Promo" className="h-8 w-auto" />
+        <img src={asset('/fibre.svg')} alt="Fibre Promo" className="h-8 w-auto" />
         <span className="hidden text-sm font-medium tracking-wide text-primaryMeta/80 sm:inline">
           Offres fibre, forfait mobile et streaming
         </span>
